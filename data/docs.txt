@@ -1,0 +1,3 @@
+AI agents are systems that can plan and execute tasks.
+MCP helps standardize communication between models and tools.
+Autonomous agents use tools to reduce hallucinations.
